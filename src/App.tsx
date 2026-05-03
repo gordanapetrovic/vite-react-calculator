@@ -1,4 +1,5 @@
 import { useState } from "react";
+import "./App.css";
 
 function App() {
   const [num1, setNum1] = useState<number>(0);
@@ -11,7 +12,7 @@ function App() {
   const divide = () => setResult(num2 !== 0 ? num1 / num2 : NaN);
 
   return (
-    <div style={{ textAlign: "center", marginTop: "50px" }}>
+   <div className="calculator">
       <h1>Kalkulator</h1>
 
       <input
